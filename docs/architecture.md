@@ -2,7 +2,7 @@
 
 ## 1. 概览
 
-本插件面向 DeepSeek Harness（0.2.2-rc.3），提供批量并行子 Agent 调度与聊天内实时进度面板。安装、使用与配置说明请参考 [README](../README.md)，平台说明与版本变更记录请参考 [KNOWN-ISSUES](KNOWN-ISSUES.md)。本文档介绍插件的核心模块职责、自适应调度机制、进度同步协议，以及与 Kimi Code Agent Swarm 的设计对照。
+本插件面向 DeepSeek Harness（0.2.3-alpha.3，兼容 0.2.2-rc.2 – 0.2.2-rc.5），提供批量并行子 Agent 调度与聊天内实时进度面板。安装、使用与配置说明请参考 [README](../README.md)，平台说明与版本变更记录请参考 [KNOWN-ISSUES](KNOWN-ISSUES.md)。本文档介绍插件的核心模块职责、自适应调度机制、进度同步协议，以及与 Kimi Code Agent Swarm 的设计对照。
 
 ## 2. 运行时架构
 
